@@ -84,7 +84,7 @@ A single dashboard that gives leadership full visibility into new-hire training 
 ## 🎓 Background
 
 - **Forward Deployed Engineer**, FedEx Ground — previously Operations Manager leading supervisors across multiple shifts
-- **Data Analyst**, Amazon
+- **AI Engineer**, Amazon
 - **Research Analyst**, National Cooperatives Development Board (Nepal) — credit risk in cooperatives
 - **MSc Financial Engineering** (WorldQuant University) · **MBA** · **PG Data Science & Business Analytics** (UT Austin) · Agentic & Generative AI certification
 
